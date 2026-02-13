@@ -1,0 +1,39 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Correct WhatsApp click-to-chat phone number",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "summary": "Update WhatsApp click-to-chat configuration so all WhatsApp actions use business number 6284051657 via WHATSAPP_CONFIG.phoneNumber.",
+      "acceptanceCriteria": [
+        "The value in frontend/src/config/whatsapp.ts (WHATSAPP_CONFIG.phoneNumber) is set to \"6284051657\".",
+        "Clicking the Header \"Chat on WhatsApp\" button opens a URL that begins with https://wa.me/6284051657",
+        "After completing a booking, clicking \"Complete Order on WhatsApp\" opens a URL that begins with https://wa.me/6284051657",
+        "No other hard-coded WhatsApp phone number remains in the frontend codebase; WhatsApp links use WHATSAPP_CONFIG.phoneNumber."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/config/whatsapp.ts",
+          "operation": "modify",
+          "description": "Set WHATSAPP_CONFIG.phoneNumber to \"6284051657\" (string) to ensure all click-to-chat links target the corrected WhatsApp business number."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Ensure the header \"Chat on WhatsApp\" button builds its wa.me URL using WHATSAPP_CONFIG.phoneNumber (no hard-coded numbers) and continues to open the link in a new tab."
+        },
+        {
+          "path": "frontend/src/features/booking/BookingConfirmation.tsx",
+          "operation": "modify",
+          "description": "Ensure the \"Complete Order on WhatsApp\" action builds its wa.me URL using WHATSAPP_CONFIG.phoneNumber (no hard-coded numbers) and continues to open the link in a new tab."
+        },
+        {
+          "path": "frontend/src/features/whatsapp/buildWhatsAppLink.ts",
+          "operation": "modify",
+          "description": "Confirm the link builder consistently returns wa.me URLs from the provided phoneNumber argument (and is the single utility used by WhatsApp actions), supporting the removal of any hard-coded numbers elsewhere in the frontend."
+        }
+      ]
+    }
+  ]
+}

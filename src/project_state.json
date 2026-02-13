@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build an e-commerce web page for the store \"Kapoor Traders\" where customers can book products and contact/place orders via WhatsApp.",
+  "architectural_notes": [],
+  "known_issues": [
+    "Incorrect WhatsApp number configured in click-to-chat flow; should be updated to 6284051657."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-customer-facing-e-commerce-landing-page-for-the-store-name-kapoor-traders-where-customers-can-browse-products-and-initiate-booking-reservation",
+      "title": "Create a customer-facing e-commerce landing page for the store name \"Kapoor Traders\" where customers can browse products and initiate booking/reservation.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-whatsapp-click-to-chat-ordering-flow-that-lets-customers-send-a-pre-filled-order-booking-message-to-the-store-whatsapp-number",
+      "title": "Implement a WhatsApp click-to-chat ordering flow that lets customers send a pre-filled order/booking message to the store WhatsApp number.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-booking-reservation-flow-where-a-customer-selects-products-or-a-product-quantity-provides-contact-details-and-confirms-the-booking-on-confirmation-generate-the-whatsapp-message-and-store-the-booking-in-the-backend-for-record-keeping",
+      "title": "Add a booking/reservation flow where a customer selects products (or a product + quantity), provides contact details, and confirms the booking; on confirmation, generate the WhatsApp message and store the booking in the backend for record-keeping.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-initial-product-catalog-seeded-in-the-backend-editable-later-in-code-and-display-it-on-the-frontend",
+      "title": "Create an initial product catalog seeded in the backend (editable later in code) and display it on the frontend.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visual-theme-suitable-for-a-small-retail-store-not-using-a-blue-purple-primary-palette-and-use-it-consistently-across-header-product-cards-buttons-and-forms",
+      "title": "Apply a cohesive visual theme suitable for a small retail store (not using a blue/purple primary palette), and use it consistently across header, product cards, buttons, and forms.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-required-generated-static-images-logo-hero-product-placeholder-to-the-frontend-as-static-assets-and-render-them-in-the-ui-do-not-serve-images-through-the-backend",
+      "title": "Add required generated static images (logo/hero/product placeholder) to the frontend as static assets and render them in the UI (do not serve images through the backend).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-whatsapp-business-phone-number-used-by-the-click-to-chat-flow-to-6284051657-so-all-whatsapp-actions-e-g-the-header-whatsapp-button-and-booking-confirmation-whatsapp-button-open-wa-me-links-for-that-number",
+      "title": "Update the WhatsApp business phone number used by the click-to-chat flow to \"6284051657\" so all WhatsApp actions (e.g., the header WhatsApp button and booking confirmation WhatsApp button) open wa.me links for that number.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create an e-commerce webpage for Kapoor Traders",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Allow customers to book/reserve products from the webpage",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Integrate WhatsApp contact/order flow (e.g., click-to-WhatsApp) for customer inquiries/orders",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Kapoor Traders",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

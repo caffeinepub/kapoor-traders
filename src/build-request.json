@@ -1,0 +1,40 @@
+{
+  "kind": "build_request",
+  "title": "Correct WhatsApp click-to-chat phone number",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "text": "Update the WhatsApp business phone number used by the click-to-chat flow to \"6284051657\" so all WhatsApp actions (e.g., the header WhatsApp button and booking confirmation WhatsApp button) open wa.me links for that number.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6",
+          "msg-7"
+        ],
+        "quotes": [
+          "Check the number you entered wrong number please correct it",
+          "6284051657"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The value in frontend/src/config/whatsapp.ts (WHATSAPP_CONFIG.phoneNumber) is set to \"6284051657\".",
+        "Clicking the Header \"Chat on WhatsApp\" button opens a URL that begins with https://wa.me/6284051657",
+        "After completing a booking, clicking \"Complete Order on WhatsApp\" opens a URL that begins with https://wa.me/6284051657",
+        "No other hard-coded WhatsApp phone number remains in the frontend codebase; WhatsApp links use WHATSAPP_CONFIG.phoneNumber."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui (read-only components).",
+    "Keep the backend single-actor architecture; no backend changes are required for this fix."
+  ],
+  "nonGoals": [
+    "Changing the pre-filled WhatsApp message text beyond what is necessary to ensure it still works with the corrected number.",
+    "Adding new contact channels or authentication changes."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

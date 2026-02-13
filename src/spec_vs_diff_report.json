@@ -1,0 +1,24 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-13T10:43:01.267Z",
+  "summary": "The diff updates WHATSAPP_CONFIG.phoneNumber to the requested value (6284051657). However, the diff summary does not provide evidence that all WhatsApp actions (Header and Booking Confirmation buttons) generate wa.me links using this config, nor that no other hard-coded WhatsApp phone numbers remain across the frontend codebase.",
+  "missing_requirements": [
+    {
+      "id": "REQ-7",
+      "requirement": "Ensure all WhatsApp actions (e.g., header WhatsApp button and booking confirmation WhatsApp button) open wa.me links for phone number 6284051657 and that WhatsApp links use WHATSAPP_CONFIG.phoneNumber with no other hard-coded WhatsApp phone numbers remaining in the frontend codebase.",
+      "reason": "Only the configuration file shows the updated phone number. No evidence in the diff summary shows updates/verification in Header or BookingConfirmation link construction, nor a removal of any other hard-coded WhatsApp numbers.",
+      "evidence": [
+        "frontend/src/config/whatsapp.ts",
+        "frontend-file-summaries.txt"
+      ]
+    }
+  ],
+  "hallucinated_features": [],
+  "confidence": 0.62,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/config/whatsapp.ts",
+    "project_state.json"
+  ]
+}

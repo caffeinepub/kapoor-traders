@@ -1,0 +1,16 @@
+{
+  "frontend/src/App.tsx": "Main application component that composes the header, hero, product grid, and footer into a complete landing page layout.",
+  "frontend/src/components/Header.tsx": "Sticky header component displaying the Kapoor Traders logo and a WhatsApp contact button.",
+  "frontend/src/components/Hero.tsx": "Hero section with banner image and welcome message for the store.",
+  "frontend/src/components/Footer.tsx": "Footer component with store information, contact details, and attribution link with UTM tracking.",
+  "frontend/src/features/catalog/ProductGrid.tsx": "Product listing component that fetches and displays products in a responsive grid with loading, error, and empty states.",
+  "frontend/src/features/catalog/ProductCard.tsx": "Individual product card component displaying product details with image fallback and a booking action button.",
+  "frontend/src/features/catalog/useCatalog.ts": "React Query hook for fetching the product catalog from the backend.",
+  "frontend/src/features/booking/BookingDialog.tsx": "Modal dialog for collecting customer booking information (name, phone, quantity, note) with form validation.",
+  "frontend/src/features/booking/BookingConfirmation.tsx": "Confirmation screen showing booking details with a WhatsApp action button to complete the order.",
+  "frontend/src/features/booking/useCreateBooking.ts": "React Query mutation hook for creating bookings via the backend actor.",
+  "frontend/src/config/whatsapp.ts": "Centralized WhatsApp configuration file storing the business phone number (6284051657) and default message prefix for all WhatsApp click-to-chat links.",
+  "frontend/src/features/whatsapp/buildWhatsAppLink.ts": "Utility function that constructs WhatsApp wa.me URLs with pre-filled messages.",
+  "frontend/src/index.css": "Global styles with warm retail-themed OKLCH color system (terracotta, cream, sage) for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom fonts, colors mapped to CSS variables, and additional utilities."
+}

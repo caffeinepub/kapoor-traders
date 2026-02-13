@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-whatsapp-business-phone-number-used-by-the-click-to-chat-flow-to-6284051657-so-all-whatsapp-actions-e-g-the-header-whatsapp-button-and-booking-confirmation-whatsapp-button-open-wa-me-links-for-that-number",
+      "featureTitle": "Update the WhatsApp business phone number used by the click-to-chat flow to \"6284051657\" so all WhatsApp actions (e.g., the header WhatsApp button and booking confirmation WhatsApp button) open wa.me links for that number.",
+      "files": [
+        "frontend/src/config/whatsapp.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

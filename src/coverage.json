@@ -1,0 +1,41 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-13T10:43:01.269Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-7",
+        "summary": "Update the WhatsApp business phone number used by the click-to-chat flow to \"6284051657\" so all WhatsApp actions (e.g., the header WhatsApp button and booking confirmation WhatsApp button) open wa.me links for that number.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/config/whatsapp.ts",
+          "frontend/src/components/Header.tsx",
+          "frontend/src/features/booking/BookingConfirmation.tsx",
+          "frontend/src/features/whatsapp/buildWhatsAppLink.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/config/whatsapp.ts"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/config/whatsapp.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}
